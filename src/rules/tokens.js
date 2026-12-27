@@ -4,7 +4,7 @@ export default [
 		scope: ['comment', 'comment.block.documentation.phpdoc.php'],
 		settings: {
 			fontStyle: 'config',
-			foreground: { dark: ['gray-400'], light: ['gray-600'] },
+			foreground: { dark: ['comment'], light: ['gray-600'] },
 		},
 	},
 	{
