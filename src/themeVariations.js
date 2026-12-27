@@ -49,16 +49,19 @@ const coffee = {
 	},
 }
 
+// Pick the comment color for each background to keep contrast just above 4.5:1.
 export default [
 	{
 		name: 'Main',
 		slug: 'main',
 		type: 'dark',
+		comment: '#8f9a9e',
 	},
 	{
 		name: 'Dark',
 		slug: 'main-dark',
 		type: 'dark',
+		comment: '#818f92',
 		variations: {
 			[BACKGROUNDS]: {
 				brightness: -0.3,
@@ -69,6 +72,7 @@ export default [
 		name: 'Coffee',
 		slug: 'coffee-dark',
 		type: 'dark',
+		comment: '#9a938c',
 		variations: coffee,
 	},
 ]

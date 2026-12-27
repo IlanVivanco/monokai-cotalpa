@@ -6,8 +6,8 @@ import variants from './themeVariations.js'
 
 const themes = []
 
-for (let { name, type, slug, variations } of variants) {
-	const translatedScheme = variations ? translateScheme(scheme, variations) : scheme
+for (let { name, type, slug, variations, comment } of variants) {
+	const translatedScheme = { ...translateScheme(scheme, variations), comment }
 	const workbechColors = assignWorkbechColors(themeBase.colors, translatedScheme, type)
 
 	// Every theme also gets an italic version.
